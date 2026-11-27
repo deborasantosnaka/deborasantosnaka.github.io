@@ -106,6 +106,9 @@ p{margin:0 0 12px;max-width:68ch}
 .end p{color:#cfe0d6;margin:6px 0 0}
 @media(max-width:900px){.tools{grid-template-columns:1fr 1fr}.three{grid-template-columns:1fr 1fr}.modes4{grid-template-columns:1fr 1fr}.hero .wrap,.case,.two{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.path{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.modes4,.grid3,.tools,.path,.three{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.hero{padding:28px 18px 32px}.btns{flex-direction:column}.btn{width:100%;justify-content:center}.modes{gap:6px}.modes li{font-size:14px;padding:4px 12px}.who{align-items:center}.avatar{width:68px;height:68px}.who b{font-size:17px}.who span{display:block;font-size:14px;line-height:1.45}.card,.tool{padding:18px}.band{padding:32px 18px}}
+@media(max-width:440px){h1{font-size:clamp(30px,9.2vw,38px)}.tiles{grid-template-columns:1fr}.tile{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px;align-items:center}.tile p{margin:0}}
+@media(max-width:380px){.tile{display:block}.tile p{margin-top:6px}}
 @media(prefers-reduced-motion:no-preference){.bar i,.abc .track i{animation:grow 1.4s ease-out both}@keyframes grow{from{width:0}}}
 </style>
 </head>
@@ -116,7 +119,7 @@ p{margin:0 0 12px;max-width:68ch}
     <div>
       <div class="kicker">Compras industriais · Manutenção e MRO</div>
       <h1>Debora Nakamura</h1>
-      <p class="lead">Compro o que mantém a fábrica produzindo e o que faz ela crescer. Negocio com método, meço o resultado e construo as ferramentas que deixam a área de Compras mais rápida e previsível.</p>
+      <p class="lead">Compro o que mantém a fábrica produzindo e o que faz ela crescer. Negocio com método, meço o resultado e uso dados e automação para deixar a área de Compras mais rápida e previsível.</p>
       <ul class="modes"><li>Presencial</li><li>Híbrido</li><li>Remoto</li><li>Compras corporativas multiplanta</li></ul>
       <div class="btns">
         <a class="btn main" href="https://www.linkedin.com/in/deboramadalena">Ver perfil no LinkedIn</a>
@@ -126,7 +129,7 @@ p{margin:0 0 12px;max-width:68ch}
     <div class="panel" aria-label="Painel de indicadores">
       <div class="who">
         <div class="avatar" role="img" aria-label="Foto de Debora Nakamura"></div>
-        <div><b>Compradora de Manutenção Industrial</b><span>MRO · Serviços · CAPEX e OPEX · Vale do Paraíba, SP</span></div>
+        <div><b>Compradora de Manutenção Industrial</b><span>MRO · Serviços · CAPEX e OPEX<br>Vale do Paraíba, SP</span></div>
       </div>
       <div class="tiles">
         <div class="tile"><div class="n">7,75<small>%</small></div><p>de economia, mais de R$ 1 milhão, em contrato de serviços, com Strategic Sourcing e TCO</p></div>
@@ -156,7 +159,7 @@ p{margin:0 0 12px;max-width:68ch}
     <p class="sub">Cada compra pede um caminho. Escolho o modelo pela urgência, pelo valor e pela frequência.</p>
     <div class="modes4">
       <div class="card"><h3>Contratos</h3><p>Serviços e manutenção com SLA, TCO, multa e responsabilidade definidos antes da assinatura.</p></div>
-      <div class="card"><h3>Fast Track</h3><p>Projetos críticos com prazo apertado: agilidade sem abrir mão de compliance e qualidade.</p></div>
+      <div class="card"><h3>Fast Track</h3><p>Projetos críticos com prazo apertado: agilidade sem abrir mão de compliance e qualidade. Na Tecnored, contratação 36,15% abaixo do orçamento de aquisição.</p></div>
       <div class="card"><h3>Spot</h3><p>Demanda pontual ou urgente, com cotação rápida e foco em prazo para a máquina não parar.</p></div>
       <div class="card"><h3>BID por categoria</h3><p>Negociação por volume para reduzir custo e tempo de compra em relação à aquisição spot ou emergencial, com curva ABC e Strategic Sourcing.</p></div>
     </div>
@@ -166,10 +169,10 @@ p{margin:0 0 12px;max-width:68ch}
 
 <section class="band" id="ferramentas">
   <div class="wrap">
-    <h2>O que eu construo para Compras</h2>
-    <p class="sub">Ferramentas simples, sem instalar nada, que tiram trabalho manual da área e mostram o resultado com clareza.</p>
+    <h2>Dados e automação a serviço de Compras</h2>
+    <p class="sub">Automações sobre os dados do ERP que tiram trabalho manual da área e mostram o resultado com clareza para a equipe e a gestão.</p>
     <div class="tools">
-      <article class="tool"><div class="stack">Excel avançado · VBA · Outlook</div><h3>Controle de pedidos e follow-up automático</h3><p>Base única alimentada pelo ERP, status de entrega por pedido e cobrança automática ao fornecedor quando a nota não chega no prazo.</p></article>
+      <article class="tool"><div class="stack">Excel avançado · VBA · Outlook</div><h3>Controle de pedidos e follow-up automático</h3><p>Acompanhamento alimentado pelo ERP, com status de entrega por pedido e cobrança automática ao fornecedor quando a nota não chega no prazo.</p></article>
       <article class="tool"><div class="stack">Excel avançado · PowerPoint</div><h3>Apuração de saving e cost avoidance</h3><p>Preço pago contra preço negociado, compra a compra, com o resultado de Compras medido e a apresentação pronta em um clique.</p></article>
       <article class="tool"><div class="stack">Excel avançado · Power BI · Python</div><h3>Análise de dados de compras</h3><p>Curva ABC, histórico de preços, comparação entre plantas e equalização de propostas para decidir com dado, não com impressão.</p></article>
       <article class="tool"><div class="stack">Power Automate · VBA</div><h3>Automação de rotinas</h3><p>Requisições organizadas automaticamente, cotações e cadastro de fornecedores padronizados, menos retrabalho no dia a dia.</p></article>
@@ -207,7 +210,7 @@ p{margin:0 0 12px;max-width:68ch}
     <div><h3>Sistemas e ferramentas</h3><ul class="list">
       <li><b>ERPs</b><span>SAP · Infor LN · TOTVS · Logix</span></li>
       <li><b>E-procurement</b><span>Nimbi · Mercado Eletrônico · Ariba</span></li>
-      <li><b>Excel avançado e VBA</b><span>Controles, macros e relatórios</span></li>
+      <li><b>Excel avançado e VBA</b><span>Macros, relatórios e análises</span></li>
       <li><b>Power BI e Power Automate</b><span>Indicadores e fluxos automáticos</span></li>
       <li><b>Python</b><span>Tratamento de dados</span></li></ul></div>
   </div>
