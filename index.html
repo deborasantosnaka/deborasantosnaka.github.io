@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Debora Nakamura · Compras</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1a15);--alt:light-dark(#eef4f0,#13241d);--ink:light-dark(#13261e,#e7f0eb);--soft:light-dark(#4b5f55,#a3b8ad);
+--line:light-dark(#d5e3da,#29403a);--deep:#123b2c;--deep2:#1a4a38;--ice:#e2efe7;--copper:#b88a1e;--gold:#d4a72c;--card:light-dark(#ffffff,#172c24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,"Source Sans 3",sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,54px);font-weight:800}
+h2{font-size:clamp(28px,3.4vw,38px);font-weight:700;margin-bottom:10px}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,18px)}
+.band.alt{background:var(--alt)}
+.sub{color:var(--soft);font-size:18px;margin-bottom:26px}
+/* hero */
+.hero{background:var(--deep);color:#eef6f1;padding:clamp(36px,5vw,72px) max(5vw,18px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{color:var(--gold);font-weight:600;margin-bottom:12px}
+.hero .lead{font-size:clamp(18px,1.7vw,20px);color:#cfe0d6;margin:16px 0 22px}
+.modes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;list-style:none;padding:0}
+.modes li{border:1px solid #5d8a74;border-radius:999px;padding:5px 14px;font-size:15px;color:#e6f1ea}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid #d9e8df;color:#fff}
+.btn.main{background:var(--gold);border-color:var(--gold);color:#13261e}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.panel{background:var(--deep2);border-radius:18px;padding:22px;box-shadow:0 20px 40px rgba(0,0,0,.25);display:grid;gap:16px}
+.who{display:flex;align-items:center;gap:16px}
+.avatar{width:84px;height:84px;border-radius:50%;flex:none;background:var(--gold);border:3px solid var(--gold);display:grid;place-items:center;font:800 30px Manrope,sans-serif;color:#fff;overflow:hidden}
+.avatar{background:url(foto.png) 59% 34%/167% no-repeat,var(--gold)}
+.who b{display:block;font:700 19px Manrope,sans-serif}
+.who span{color:#bcd3c6;font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{background:rgba(255,255,255,.07);border-radius:12px;padding:14px}
+.tile .n{font:800 clamp(30px,3.4vw,40px)/1 Manrope,sans-serif;color:#fff;white-space:nowrap}
+.tile .n small{font-size:.5em;margin-left:3px;color:var(--gold)}
+.tile p{margin:6px 0 0;font-size:14px;color:#cfe0d6;line-height:1.4}
+.bar{height:8px;border-radius:8px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:var(--copper);border-radius:8px}
+/* scope */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--soft);font-size:15.5px;margin:0}
+.card .ic{width:40px;height:40px;border-radius:10px;background:var(--ice);display:grid;place-items:center;margin-bottom:14px}
+.card .ic svg{width:22px;height:22px;stroke:var(--deep);fill:none;stroke-width:2}
+/* case */
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font:700 18px Manrope,sans-serif}
+.steps b{display:block;margin-bottom:2px}
+.steps span{color:var(--soft);font-size:15.5px}
+.abc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:18px}
+.abc .row{display:grid;grid-template-columns:2.2em minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:10px 0}
+.abc .row b{font:800 18px Manrope,sans-serif;color:var(--deep)}
+:root[data-theme=dark] .abc .row b{color:#8fc9ab}
+.abc .track{height:12px;border-radius:8px;background:var(--alt)}
+.abc .track i{display:block;height:100%;border-radius:8px;background:var(--deep)}
+.abc .row:nth-child(3) .track i{background:var(--copper)}
+.abc .row span{text-align:right;font-size:14px;color:var(--soft);white-space:nowrap}
+.small{font-size:14px;color:var(--soft)}
+.modes4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.modes4 .card{border-top:4px solid var(--deep)}
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;border-top:4px solid var(--copper)}
+.tool .stack{font-size:14px;color:var(--copper);font-weight:600;margin-bottom:6px}
+.tool p{color:var(--soft);font-size:15.5px;margin:8px 0 0}
+/* path */
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.step{border-top:3px solid var(--deep);padding-top:14px}
+:root[data-theme=dark] .step{border-color:#8fc9ab}
+.step p{color:var(--soft);font-size:15px;margin:6px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.two h3{margin-bottom:12px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.three h3{margin-bottom:12px;padding-bottom:8px;border-bottom:3px solid var(--gold)}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.list b{display:block;font-weight:600}
+.list span{color:var(--soft);font-size:15px}
+/* footer */
+.end{background:var(--deep);color:#eef6f1;text-align:left}
+.end .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.end p{color:#cfe0d6;margin:6px 0 0}
+@media(max-width:900px){.tools{grid-template-columns:1fr 1fr}.three{grid-template-columns:1fr 1fr}.modes4{grid-template-columns:1fr 1fr}.hero .wrap,.case,.two{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.path{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.modes4,.grid3,.tools,.path,.three{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:no-preference){.bar i,.abc .track i{animation:grow 1.4s ease-out both}@keyframes grow{from{width:0}}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Compras industriais · Manutenção e MRO</div>
+      <h1>Debora Nakamura</h1>
+      <p class="lead">Compro o que mantém a fábrica produzindo e o que faz ela crescer. Negocio com método, meço o resultado e construo as ferramentas que deixam a área de Compras mais rápida e previsível.</p>
+      <ul class="modes"><li>Presencial</li><li>Híbrido</li><li>Remoto</li><li>Compras corporativas multiplanta</li></ul>
+      <div class="btns">
+        <a class="btn main" href="https://www.linkedin.com/in/deboramadalena">Ver perfil no LinkedIn</a>
+        <a class="btn" href="#caso">Como eu negocio</a>
+      </div>
+    </div>
+    <div class="panel" aria-label="Painel de indicadores">
+      <div class="who">
+        <div class="avatar" role="img" aria-label="Foto de Debora Nakamura"></div>
+        <div><b>Compradora de Manutenção Industrial</b><span>MRO · Serviços · CAPEX e OPEX · Vale do Paraíba, SP</span></div>
+      </div>
+      <div class="tiles">
+        <div class="tile"><div class="n">7,75<small>%</small></div><p>de economia, mais de R$ 1 milhão, em contrato de serviços, com Strategic Sourcing e TCO</p></div>
+        <div class="tile"><div class="n">43<small>%</small></div><p>de redução no custo de fretes após reestruturar a gestão do serviço</p></div>
+        <div class="tile"><div class="n">6<small>estados</small></div><p>Compras corporativas para plantas em SP, PR, CE, MG, BA e PA</p></div>
+        <div class="tile"><div class="n">+15<small>anos</small></div><p>em Compras industriais, de autopeças a refrigeração</p></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="escopo">
+  <div class="wrap">
+    <h2>O que eu compro</h2>
+    <p class="sub">Em manutenção, o custo mais caro não aparece no pedido: é a máquina parada. Por isso olho prazo, risco e custo total, e não só o preço unitário.</p>
+    <div class="grid3">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div><h3>Manutenção industrial</h3><p>Peças de reposição e críticas, elétrica e automação, fixadores, usinagem, caldeiraria e serviços de manutenção preventiva e corretiva.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><h3>Manutenção predial e utilidades</h3><p>Pintura, conservação, infraestrutura e utilidades da fábrica, além de serviços terceirizados de facilities, com escopo bem definido antes de cotar.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><h3>CAPEX e projetos</h3><p>Máquinas, expansão de fábrica e implantação de nova planta, inclusive em regime Fast Track, com TCO e governança contratual.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="caso">
+  <div class="wrap">
+    <h2>Como eu negocio</h2>
+    <p class="sub">Cada compra pede um caminho. Escolho o modelo pela urgência, pelo valor e pela frequência.</p>
+    <div class="modes4">
+      <div class="card"><h3>Contratos</h3><p>Serviços e manutenção com SLA, TCO, multa e responsabilidade definidos antes da assinatura.</p></div>
+      <div class="card"><h3>Fast Track</h3><p>Projetos críticos com prazo apertado: agilidade sem abrir mão de compliance e qualidade.</p></div>
+      <div class="card"><h3>Spot</h3><p>Demanda pontual ou urgente, com cotação rápida e foco em prazo para a máquina não parar.</p></div>
+      <div class="card"><h3>BID por categoria</h3><p>Negociação por volume para reduzir custo e tempo de compra em relação à aquisição spot ou emergencial, com curva ABC e Strategic Sourcing.</p></div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="band" id="ferramentas">
+  <div class="wrap">
+    <h2>O que eu construo para Compras</h2>
+    <p class="sub">Ferramentas simples, sem instalar nada, que tiram trabalho manual da área e mostram o resultado com clareza.</p>
+    <div class="tools">
+      <article class="tool"><div class="stack">Excel avançado · VBA · Outlook</div><h3>Controle de pedidos e follow-up automático</h3><p>Base única alimentada pelo ERP, status de entrega por pedido e cobrança automática ao fornecedor quando a nota não chega no prazo.</p></article>
+      <article class="tool"><div class="stack">Excel avançado · PowerPoint</div><h3>Apuração de saving e cost avoidance</h3><p>Preço pago contra preço negociado, compra a compra, com o resultado de Compras medido e a apresentação pronta em um clique.</p></article>
+      <article class="tool"><div class="stack">Excel avançado · Power BI · Python</div><h3>Análise de dados de compras</h3><p>Curva ABC, histórico de preços, comparação entre plantas e equalização de propostas para decidir com dado, não com impressão.</p></article>
+      <article class="tool"><div class="stack">Power Automate · VBA</div><h3>Automação de rotinas</h3><p>Requisições organizadas automaticamente, cotações e cadastro de fornecedores padronizados, menos retrabalho no dia a dia.</p></article>
+      <article class="tool"><div class="stack">HTML</div><h3>Páginas de acompanhamento e apresentação</h3><p>Painéis de pedidos e SLA, apresentações de resultados e materiais de treinamento que abrem em qualquer navegador.</p></article>
+      <article class="tool"><div class="stack">Inteligência artificial</div><h3>IA aplicada a Compras</h3><p>Análise de contratos e propostas, preparação de cotações e comunicação com fornecedores, e criação rápida de ferramentas para o time.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="trajetoria">
+  <div class="wrap">
+    <h2>Trajetória</h2>
+    <p class="sub">Compras corporativas atendendo plantas em estados diferentes, no local e à distância.</p>
+    <div class="path">
+      <div class="step"><h3>Bundy Refrigeration</h3><p>Refrigeração. Compras corporativas de manutenção para três fábricas (SP, PR e CE), contratos de serviço, apoio aos key users no piloto do Infor LN e Lean Six Sigma Yellow Belt.</p></div>
+      <div class="step"><h3>Tecnored</h3><p>Tecnologia para siderurgia. CAPEX e OPEX para Pesquisa e Desenvolvimento (P&D), Engenharia, Operação, Manutenção e TI e compras da implantação de uma nova planta no Pará.</p></div>
+      <div class="step"><h3>AGC Vidros do Brasil</h3><p>Vidros. OPEX, projetos, MRO e serviços para as linhas building e automotiva, BIDs, RFI, RFQ, RFP e e-procurement.</p></div>
+      <div class="step"><h3>Adler Pelzer e CIE Autocom</h3><p>Autopeças. Na Adler Pelzer, compras das plantas da Bahia, de forma remota, e de MG. Na CIE Autocom, indiretos, serviços, fretes e CAPEX da planta de SP, incluindo a obra de expansão.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="formacao">
+  <div class="wrap three">
+    <div><h3>Formação</h3><ul class="list">
+      <li><b>Tecnólogo em Gestão Empresarial</b><span>FATEC</span></li>
+      <li><b>MBA em Gestão Estratégica de Negócios</b><span>Anhanguera</span></li>
+      <li><b>Bacharel em Administração</b><span>O.G.E.</span></li>
+      <li><b>Técnico em Informática</b><span>ETEC</span></li></ul></div>
+    <div><h3>Certificações</h3><ul class="list">
+      <li><b>Lean Six Sigma Yellow Belt</b><span>Bundy Refrigeration</span></li>
+      <li><b>Negociação e Formação do Contrato</b><span>FGV</span></li>
+      <li><b>Metodologia Strategic Sourcing</b><span>INLACCE</span></li>
+      <li><b>IA em Procurement</b><span>PG Consulting</span></li></ul></div>
+    <div><h3>Sistemas e ferramentas</h3><ul class="list">
+      <li><b>ERPs</b><span>SAP · Infor LN · TOTVS · Logix</span></li>
+      <li><b>E-procurement</b><span>Nimbi · Mercado Eletrônico · Ariba</span></li>
+      <li><b>Excel avançado e VBA</b><span>Controles, macros e relatórios</span></li>
+      <li><b>Power BI e Power Automate</b><span>Indicadores e fluxos automáticos</span></li>
+      <li><b>Python</b><span>Tratamento de dados</span></li></ul></div>
+  </div>
+</section>
+
+<footer class="band end" id="contato">
+  <div class="wrap">
+    <div><h2>Vamos conversar?</h2><p>Disponível para atuação presencial, híbrida ou remota.</p></div>
+    <a class="btn main" href="https://www.linkedin.com/in/deboramadalena">Falar pelo LinkedIn</a>
+  </div>
+</footer>
+
+</body>
+</html>
