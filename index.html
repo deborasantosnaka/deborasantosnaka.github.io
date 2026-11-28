@@ -110,6 +110,18 @@ p{margin:0 0 12px;max-width:68ch}
 @media(max-width:440px){h1{font-size:clamp(30px,9.2vw,38px)}.tiles{grid-template-columns:1fr}.tile{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px;align-items:center}.tile p{margin:0}}
 @media(max-width:380px){.tile{display:block}.tile p{margin-top:6px}}
 @media(prefers-reduced-motion:no-preference){.bar i,.abc .track i{animation:grow 1.4s ease-out both}@keyframes grow{from{width:0}}}
+:root{--bg:light-dark(#FAF8F3,#0d1a15);--alt:light-dark(#F2EFE7,#13241d);--card:light-dark(#FFFEFB,#172c24);--line:light-dark(#E3DED2,#29403a)}
+.hero{background:light-dark(#FAF8F3,#0f2219);color:var(--ink);border-bottom:1px solid var(--line)}
+.hero h1{color:light-dark(#123b2c,#eef6f1)}
+.kicker{color:light-dark(#8a6a12,#d4a72c)}
+.hero .lead{color:light-dark(#3f5249,#cfe0d6)}
+.modes li{border-color:light-dark(#c9d6cd,#5d8a74);color:light-dark(#2d4a3d,#e6f1ea);background:light-dark(#ffffff80,transparent)}
+.btn{border-color:light-dark(#123b2c,#d9e8df);color:light-dark(#123b2c,#fff)}
+.btn.main{color:#13261e}
+.panel{background:var(--deep);box-shadow:0 10px 24px rgba(18,59,44,.14)}
+.tile{background:rgba(255,255,255,.08)}
+.card,.tool{box-shadow:none}
+.panel{color:#eef6f1}.panel .who b{color:#fff}
 </style>
 </head>
 <body>
